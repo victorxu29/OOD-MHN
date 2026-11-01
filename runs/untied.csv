@@ -1,0 +1,2 @@
+epoch,train_loss,val_loss,val_ppl,val_tok_acc,val_bleu,val_p1,val_p4,val_len_ratio,val_exact,grad_norm,lr,epoch_time_s
+1,5.3965,2.8531,17.341,0.54829,14.287,0.53109,0.042263,0.96276,0.018,1.0165,0.000419,518.78
