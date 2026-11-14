@@ -1,0 +1,16 @@
+name: base
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - conda[version='>=26.9.4']
+  - mamba[version='>=2.9.0']
+  - certifi[version='>=2026.10.19']
+  - ca-certificates[version='>=2026.10.19']
+  - pip[version='>=26.2.2']
+  - ipykernel
+  - nbformat
+  - plotly
+  - matplotlib
+  - scipy
+prefix: /opt/homebrew/Caskroom/miniforge/base
