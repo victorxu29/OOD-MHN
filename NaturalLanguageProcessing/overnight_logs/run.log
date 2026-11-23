@@ -1,0 +1,43 @@
+=== Mon Nov 23 02:26:32 EST 2026 start MHN-Tied-large-seq2seq.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+MHN-Tied-large-seq2seq.ipynb: cell 0 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 1 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 2 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 3 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 4 done in 0.8 min
+MHN-Tied-large-seq2seq.ipynb: cell 5 done in 149.7 min
+MHN-Tied-large-seq2seq.ipynb: cell 6 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 7 done in 0.1 min
+MHN-Tied-large-seq2seq.ipynb: cell 8 done in 0.1 min
+MHN-Tied-large-seq2seq.ipynb: cell 9 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 10 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 11 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 12 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: cell 13 done in 0.0 min
+MHN-Tied-large-seq2seq.ipynb: ALL DONE
+=== Mon Nov 23 04:57:23 EST 2026 end MHN-Tied-large-seq2seq.ipynb (exit 0)
+=== Mon Nov 23 04:57:23 EST 2026 start MHN-Untied-large-seq2seq.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+MHN-Untied-large-seq2seq.ipynb: cell 0 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 1 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 2 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 3 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 4 done in 0.8 min
+MHN-Untied-large-seq2seq.ipynb: cell 5 done in 141.4 min
+MHN-Untied-large-seq2seq.ipynb: cell 6 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 7 done in 0.1 min
+MHN-Untied-large-seq2seq.ipynb: cell 8 done in 0.1 min
+MHN-Untied-large-seq2seq.ipynb: cell 9 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 10 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 11 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 12 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: cell 13 done in 0.0 min
+MHN-Untied-large-seq2seq.ipynb: ALL DONE
+=== Mon Nov 23 07:19:51 EST 2026 end MHN-Untied-large-seq2seq.ipynb (exit 0)
+=== Mon Nov 23 07:19:51 EST 2026 start MHN-helsinki-large.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+MHN-helsinki-large.ipynb: cell 0 done in 0.1 min
+MHN-helsinki-large.ipynb: cell 1 done in 0.0 min
+MHN-helsinki-large.ipynb: cell 2 done in 0.0 min
+MHN-helsinki-large.ipynb: cell 3 done in 0.0 min
+MHN-helsinki-large.ipynb: cell 4 done in 3.0 min
