@@ -1,9 +1,9 @@
 # Runs a notebook top to bottom in its own kernel and saves it after every cell, so outputs survive a failure.
-import sys, time, nbformat
+import os, sys, time, nbformat
 from nbclient import NotebookClient
 path = sys.argv[1]
 nb = nbformat.read(path, as_version=4)
-client = NotebookClient(nb, timeout=None, kernel_name="python3", resources={"metadata": {"path": "."}})
+client = NotebookClient(nb, timeout=None, kernel_name="python3", resources={"metadata": {"path": os.path.dirname(path) or "."}})
 with client.setup_kernel():
     for i, cell in enumerate(nb.cells):
         if cell.cell_type != "code":
