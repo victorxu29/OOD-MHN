@@ -53,3 +53,12 @@ marian_big,frag_en(fr),15.57,2.136
 marian_big,frag_en(it),16.27,2.042
 marian_big,frag_en(da),13.43,2.188
 marian_big,frag_en(fi),11.53,2.334
+nllb,english,39.2,1.16
+nllb,fr,33.0,1.67
+nllb,it,31.9,1.72
+nllb,da,30.8,1.74
+nllb,fi,27.5,1.88
+nllb,frag_en(fr),37.6,1.23
+nllb,frag_en(it),38.1,1.2
+nllb,frag_en(da),38.8,1.19
+nllb,frag_en(fi),38.1,1.2
