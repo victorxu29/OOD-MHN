@@ -193,3 +193,29 @@ ImageDetection/scripts/_v8.json
 ImageDetection/scripts/_artifact_D.json
 
 ImageDetection/scripts/_perimage_*.npz
+
+# Release clean-up (2026-12-05): kept on disk, left out of the public repository
+.DS_Store
+__pycache__/
+outdated/
+overviews:docs/
+pendulum_transformer.ipynb
+good_pendulum_transformer.pth
+patchedViTV1.png
+environment.yml
+ImageDetection/data/
+ImageDetection/old_with_detection/
+ImageDetection/scripts/
+ImageDetection/ViTLogs/
+ImageDetection/landscapes/landscapes_vit/
+NaturalLanguageProcessing/datasets/
+NaturalLanguageProcessing/europarl/
+NaturalLanguageProcessing/six_model_comparison/
+NaturalLanguageProcessing/overnight_logs/
+NaturalLanguageProcessing/basinplot.png
+NaturalLanguageProcessing/crossbasin2-5-22.png
+NaturalLanguageProcessing/energy_grid.html
+# old _v2 folders: only the shared test split and sentence pairs are needed
+NaturalLanguageProcessing/landscapes/*-landscapes_v2/*
+!NaturalLanguageProcessing/landscapes/*-landscapes_v2/test_df.pkl
+!NaturalLanguageProcessing/landscapes/*-landscapes_v2/pairs.pkl

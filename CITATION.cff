@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Interpreting Out-of-Distribution Attention Queries via Modern Hopfield Dynamics"
+type: software
+authors:
+  - given-names: Victor
+    family-names: Xu
+    affiliation: Newark Academy
+  - given-names: Rohit
+    family-names: Barua
+    affiliation: Newark Academy
+  - given-names: Aidan
+    family-names: Cheng
+    affiliation: Newark Academy
+version: 1.0.0
+# date-released: YYYY-MM-DD    # TODO: the day you publish the release
+# doi: 10.5281/zenodo.XXXXXXX   # TODO: the Zenodo DOI
+license: MIT
+repository-code: "https://github.com/victorxu29/OOD-MHN"
+keywords:
+  - modern Hopfield networks
+  - attention
+  - transformers
+  - out-of-distribution
+  - energy landscapes
+  - interpretability
+preferred-citation:
+  type: article
+  title: "Interpreting Out-of-Distribution Attention Queries via Modern Hopfield Dynamics"
+  authors:
+    - given-names: Victor
+      family-names: Xu
+      affiliation: Newark Academy
+    - given-names: Rohit
+      family-names: Barua
+      affiliation: Newark Academy
+    - given-names: Aidan
+      family-names: Cheng
+      affiliation: Newark Academy
+  year: 2026
+  # doi: TODO                   # the paper's DOI or arXiv link once it exists
