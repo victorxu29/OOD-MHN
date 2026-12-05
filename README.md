@@ -4,7 +4,7 @@ Victor Xu, Rohit Barua, Aidan Cheng
 
 Newark Academy, Livingston, NJ
 
-Paper: TODO (Zenodo DOI / arXiv link)
+Paper DOI: 10.5281/zenodo.24873559
 
 
 
@@ -130,9 +130,13 @@ The code in this repository is released under the MIT License (see `LICENSE`).
 
 ```bibtex
 @misc{xu2026hopfieldood,
-  title  = {Interpreting Out-of-Distribution Attention Queries via Modern Hopfield Dynamics},
-  author = {Xu, Victor and Barua, Rohit and Cheng, Aidan},
-  year   = {2026},
-  note   = {Preprint. TODO: DOI}
+  title     = {Interpreting Out-of-Distribution Attention Queries via Modern Hopfield Dynamics},
+  author    = {Xu, Victor and Barua, Rohit and Cheng, Aidan},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24873559},
+  url       = {https://doi.org},
+  note      = {Preprint}
 }
+
 ```
