@@ -1,0 +1,41 @@
+tied          english      confidence in own output 0.686 (median 0.696), output length 24.3
+tied          frag_en(fr)  confidence in own output 0.256 (median 0.242), output length 39.1
+tied          frag_en(fi)  confidence in own output 0.206 (median 0.193), output length 41.4
+tied          fr           confidence in own output 0.211 (median 0.202), output length 53.5
+tied          fi           confidence in own output 0.195 (median 0.188), output length 51.2
+untied        english      confidence in own output 0.694 (median 0.712), output length 24.0
+untied        frag_en(fr)  confidence in own output 0.263 (median 0.254), output length 39.3
+untied        frag_en(fi)  confidence in own output 0.206 (median 0.192), output length 41.5
+untied        fr           confidence in own output 0.214 (median 0.203), output length 53.8
+untied        fi           confidence in own output 0.198 (median 0.187), output length 57.1
+tied_large    english      confidence in own output 0.742 (median 0.746), output length 24.3
+tied_large    frag_en(fr)  confidence in own output 0.399 (median 0.391), output length 41.9
+tied_large    frag_en(fi)  confidence in own output 0.369 (median 0.356), output length 47.6
+tied_large    fr           confidence in own output 0.348 (median 0.339), output length 54.4
+tied_large    fi           confidence in own output 0.348 (median 0.335), output length 63.7
+untied_large  english      confidence in own output 0.751 (median 0.760), output length 24.5
+untied_large  frag_en(fr)  confidence in own output 0.416 (median 0.405), output length 42.2
+untied_large  frag_en(fi)  confidence in own output 0.388 (median 0.381), output length 46.9
+untied_large  fr           confidence in own output 0.360 (median 0.353), output length 52.5
+untied_large  fi           confidence in own output 0.366 (median 0.355), output length 60.2
+W1127 16:39:01.194000 52333 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/258 [00:00<?, ?it/s]Loading weights: 100%|██████████| 258/258 [00:00<00:00, 36209.82it/s]
+[transformers] Both `max_new_tokens` (=100) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Traceback (most recent call last):
+  File "/Users/victor/Desktop/isef/NaturalLanguageProcessing/paper_figures/discussion_checks/language_confidence.py", line 24, in <module>
+    o = model.generate(input_ids=s, attention_mask=sm, num_beams=1, do_sample=False, max_new_tokens=100, output_scores=True, return_dict_in_generate=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Caskroom/miniforge/base/envs/isef/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Caskroom/miniforge/base/envs/isef/lib/python3.11/site-packages/transformers/generation/utils.py", line 3007, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Caskroom/miniforge/base/envs/isef/lib/python3.11/site-packages/transformers/generation/utils.py", line 3294, in _sample
+    steps_to_undo = stop_check.finish()
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Caskroom/miniforge/base/envs/isef/lib/python3.11/site-packages/transformers/generation/utils.py", line 488, in finish
+    for layer in self.cache.layers:
+                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'EncoderDecoderCache' object has no attribute 'layers'

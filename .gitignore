@@ -180,3 +180,16 @@ NaturalLanguageProcessing/landscapes/*-landscapes_*/logs_*.pt
 NaturalLanguageProcessing/landscapes/*-landscapes_*/db_*.pkl
 NaturalLanguageProcessing/landscapes/*-landscapes_*/old_150/logs_*.pt
 NaturalLanguageProcessing/landscapes/*-landscapes_*/old_150/db_*.pkl
+
+# ImageDetection after the 2026-11-24 tidy-up: landscape folders now live in ImageDetection/landscapes/
+ImageDetection/landscapes/*-landscapes_*/db_*.pkl
+ImageDetection/landscapes/*-landscapes_*/preds_*.pt
+ImageDetection/landscapes/*-landscapes_*/train_features.pt
+ImageDetection/landscapes/*-landscapes_*/reference_features.pt
+ImageDetection/landscapes/landscapes_vit/logs_*.pt
+ImageDetection/landscapes/landscapes_vit/db_*.pkl
+ImageDetection/untied-large/best.pt
+ImageDetection/scripts/_v8.json
+ImageDetection/scripts/_artifact_D.json
+
+ImageDetection/scripts/_perimage_*.npz
